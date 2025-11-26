@@ -1,0 +1,28 @@
+{
+  "name": "apiiro-mongo-mcp",
+  "version": "1.0.0",
+  "description": "Apiiro MCP server for MongoDB via kubectl exec with gcloud auth and client selection",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "apiiro-mongo-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepare": "npm run build"
+  },
+  "keywords": ["mcp", "mongodb", "kubectl", "gcloud"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
+
